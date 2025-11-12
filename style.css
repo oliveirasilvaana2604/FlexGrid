@@ -1,0 +1,64 @@
+/* Reset simples */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+/* Container geral */
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Barra de navegação */
+.header {
+    background-color: rgb(46, 20, 141);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Área principal */
+.main-content {
+    display: flex;
+    flex: 1;
+}
+
+/* Menu lateral */
+.sidebar{
+    background-color: rgb(30, 9, 100);
+    flex: 1;
+    padding: 20px;
+    min-width: 200px;
+    color: #fff;
+}
+
+.content{
+    flex: 3;
+    padding: 20px;
+
+}
+
+/* Rodapé */
+.footer {
+    background-color: rgb(46, 15, 130);
+    color: rgb(37, 18, 142);
+    text-align: center;
+    padding: 15px;
+    color: #fff;
+}
+
+/* Responsividade simples */
+@media (max-width: 768px){
+    .main-content {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        min-width: auto;
+    }
+}
